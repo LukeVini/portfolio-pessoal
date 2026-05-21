@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-ink: #2f2a24;
+  --color-muted: #76695f;
+  --color-brand: #b7795f;
+  --color-brand-strong: #8f5f4a;
+  --color-line: #e7ddd0;
+  --color-panel: #fffaf3;
+  --color-panel-soft: #f2eadf;
+  --shadow-soft: 0 18px 50px rgba(91, 71, 52, 0.08);
+}
+
+:root {
+  color: #2f2a24;
+  background: #faf7f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(216, 176, 140, 0.22), transparent 28rem),
+    radial-gradient(circle at top right, rgba(143, 143, 106, 0.14), transparent 24rem),
+    #faf7f2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #b7795f;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #2f2a24;
+  background: #eadfce;
+}
+
+.page {
+  width: min(56rem, calc(100% - 2rem));
+  margin-inline: auto;
+  padding-block: 2rem 4rem;
+}
+
+.link {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link:hover {
+  color: var(--color-brand-strong);
+}
+
+.soft-card {
+  border: 1px solid rgba(128, 111, 91, 0.14);
+  background: rgba(255, 250, 243, 0.9);
+  box-shadow: var(--shadow-soft);
+  border-radius: 1.25rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--color-brand);
+  color: white;
+  padding: 0.75rem 1.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: var(--color-brand-strong);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid var(--color-line);
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--color-ink);
+  padding: 0.75rem 1.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.btn-secondary:hover {
+  border-color: rgba(183, 121, 95, 0.45);
+  background: white;
+}
+
+.skill-pill {
+  border: 1px solid var(--color-line);
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 9999px;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+/* Container fixa a proporção — a imagem preenche por dentro */
+.media-frame-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-line);
+  background: linear-gradient(145deg, var(--color-panel-soft), var(--color-panel));
+}
+
+.media-frame-detail {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-line);
+  background: linear-gradient(145deg, var(--color-panel-soft), var(--color-panel));
+}
+
+.media-frame-cover img,
+.media-frame-detail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-banner-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.media-banner-title-cover {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  font-size: clamp(1rem, 3.5vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #fffaf3;
+  text-shadow: 0 2px 16px rgba(47, 42, 36, 0.35);
+}
+
+.media-banner-title-detail {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #fffaf3;
+  text-shadow: 0 2px 20px rgba(47, 42, 36, 0.4);
+}

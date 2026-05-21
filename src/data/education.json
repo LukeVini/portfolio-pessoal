@@ -1,0 +1,23 @@
+[
+  {
+    "id": "formacao-1",
+    "institution": "SENAI-MG",
+    "course": "Jovem Aprendiz - Desenvolvimento Web",
+    "period": "2023 — 2023",
+    "description": "Formação em Desenvolvimento Web, com foco em Frontend e Backend, utilizando tecnologias como HTML, CSS, JavaScript, React, Node.js, entre outras."
+  },
+  {
+    "id": "formacao-2",
+    "institution": "FUMEC",
+    "course": "Administração",
+    "period": "2025-2025",
+    "description": "Neste curso aprendi algumas aplicacoes práticas da administração, como: gestão de projetos, gestão de equipe, gestão de recursos, entre outras. Não o concluí, pois não me encontrei na área de administração, mas foi uma experiência muito boa e me ajudou a entender melhor a área, bem como desenhar sistemas de gestão e processos internos de empreas."
+  },
+  {
+    "id": "formacao-3",
+    "institution": "UFMG",
+    "course": "Geografia",
+    "period": "2025-2025",
+    "description": "Aqui aprendi a base de geografia, como: mapas, cartografia, entre outras. Me encontrei na área de Geoprocessamento e Geoinformação, com utilização de tecnologias como: ArcGIS, QGIS, entre outras. Com estes conhecimentos fui capaz de criar o Atlas2B. Atualmente estou com a matricula trancada, mas continuo com o conhecimento adquirido e com disposição para continuar aprendendo mais sobre a área e a maneira como a trativa de dados pode ser utilizada para o bem da sociedade."
+  }
+]

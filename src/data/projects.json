@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "atlas2b",
+    "title": "Atlas2B - Prospecção de Leads",
+    "category": "Full-stack",
+    "year": "2026",
+    "summary": "Inteligência territorial para a prospecção de leads.",
+    "description": "Atlas2B é uma plataforma de inteligência territorial para a prospecção de leads. Ele transforma dados públicos em insights estratégicos para a tomada de decisão.",
+    "impact": "Atlas2B foi criado para ajudar a sanar uma dor dentro da AIESEC, organização da qual sou membro desde 2025, onde precisávamos buscar empresas em uma região específica para fazer parcerias, e os produtos existentes no mercado não atendiam às nossas necessidades.",
+    "stack": ["React", "TypeScript", "Kotlin", "PostgreSQL", "Docker", "Ktor"],
+    "coverImage": "/projects/Capa-Atlas2b.png",
+    "detailImage": "/projects/Projeto-Atlas2b.png",
+    "codeAvailability": "closed",
+    "codeNote": "Código proprietário em produção.",
+    "liveUrl": "https://atlas2b.com.br"
+  },
+  {
+    "slug": "vittozao",
+    "title": "Vittozao - Linktree personalizado",
+    "category": "Full-stack",
+    "year": "2024",
+    "summary": "Linktree personalizado para centralizar links e presença digital.",
+    "description": "Criada para sanar um problema com o linktree original, que com grandes quantidades de links ficava muito pesado e difícil de atualizar, nesta versão do linktree, o usuário realiza a atualização de links de forma simples e rápida através de um arquivo Excel e um botão para atualizar o linktree feito com VBA.",
+    "impact": "Redução de tempo de atualização de links e melhoria na experiência do usuário, além de ser mais fácil de atualizar e manter, atualizado pela ultima vez em 2026.",
+    "stack": ["PHP", "SQLite", "Tailwind CSS", "HTML", "CSS", "VBA", "Excel"],
+    "coverImage": "/projects/Capa-vittozao.png",
+    "detailImage": "/projects/Projeto-vittozao.png",
+    "codeAvailability": "closed",
+    "codeNote": "Código proprietário em produção. Desenvolvimento autoral com autorização do Vittozão para divulgação no portfólio.",
+    "liveUrl": "https://vittozao.com"
+  },
+  {
+    "slug": "pobresettings",
+    "title": "PobreSettings",
+    "category": "Full-stack",
+    "year": "2025",
+    "summary": "Site para visualizar configurações de setups de jogadores de Counter Strike 2 e apresentar alternativas de equipamentos baratas e custo-benefício.",
+    "description": "Aplicativo criado para visualizar configurações de setups de jogadores de Counter Strike 2 e apresentar alternativas de equipamentos baratas e custo-benefício.",
+    "impact": "Ajuda a comunidade de jogadores de Counter Strike 2 a encontrar equipamentos baratos e de custo-benefício.",
+    "stack": ["Laravel", "PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+    "coverImage": "/projects/exemplo-cover.jpg",
+    "detailImage": "/projects/exemplo-detail.jpg",
+    "codeAvailability": "closed",
+    "liveUrl": "https://pobresettings.com"
+  },
+  {
+    "slug": "audio-tts",
+    "title": "Audio TTS - Text to Speech para Livestreams",
+    "category": "Backend",
+    "year": "2024",
+    "summary": "Ferramenta para converter texto em audios customizados para livestreams.",
+    "description": "Ferramenta criada para sanar um problema com a ferramenta de texto para audio do Twitch, que não permitia customização de audios e tinha limitações de uso, esta ferramenta permite converter texto em audios customizados para livestreams, com opções de velocidade, pitch, volume, entre outras, e é feita com a API do ElevenLabs.",
+    "impact": "Ferramenta criada para sanar um problema com a ferramenta de texto para audio do Twitch, que não permitia customização de audios e tinha limitações de uso, esta ferramenta permite converter texto em audios customizados para livestreams, com opções de velocidade, pitch, volume, entre outras, e é feita com a API do ElevenLabs.",
+    "stack": ["Node.js", "TypeScript", "React", "Tailwind CSS", "Vite", "ElevenLabs API", "Mercado Pago API"],
+    "coverImage": "/projects/Capa-audio-tts.png",
+    "detailImage": "/projects/Projeto-audio-tts.png",
+    "codeAvailability": "public",
+    "liveUrl": "https://vittozao.com/doar",
+    "repositoryUrl": "https://github.com/LukeVini/donate-tts"
+  }
+]
