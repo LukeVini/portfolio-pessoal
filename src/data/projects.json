@@ -11,8 +11,7 @@
     "coverImage": "/projects/Capa-Atlas2b.png",
     "detailImage": "/projects/Projeto-Atlas2b.png",
     "codeAvailability": "closed",
-    "codeNote": "Código proprietário em produção.",
-    "liveUrl": "https://atlas2b.com.br"
+    "codeNote": "Projeto encerrado, código privado."
   },
   {
     "slug": "vittozao",
@@ -54,8 +53,7 @@
     "stack": ["Node.js", "TypeScript", "React", "Tailwind CSS", "Vite", "ElevenLabs API", "Mercado Pago API"],
     "coverImage": "/projects/Capa-audio-tts.png",
     "detailImage": "/projects/Projeto-audio-tts.png",
-    "codeAvailability": "public",
-    "liveUrl": "https://vittozao.com/doar",
-    "repositoryUrl": "https://github.com/LukeVini/donate-tts"
+    "codeAvailability": "private",
+    "liveUrl": "https://vittozao.com/doar"
   }
 ]
